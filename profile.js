@@ -23,7 +23,7 @@ window.portfolio = {
   experience: [
     {
       tab: "IISc",
-      title: "Research Intern · Power Electronics",
+      title: "Research Assistant · Power Electronics",
       organisation: "Power Electronics Lab, IISc Bengaluru",
       description: "Under Prof. L. Umanand’s guidance, I modelled a four-cell balancing circuit in LTspice. I designed a differential sensing stage and low-pass filter to condition each cell voltage for a 3.3 V microcontroller."
     },
@@ -34,13 +34,13 @@ window.portfolio = {
       description: "In Prof. B. K. Das’s group, I worked on the analog interface and FPGA processing for a quantum random number generator. I also evaluated the resulting bit streams using statistical tests."
     },
     {
-      tab: "CyStar",
+      tab: "CyStar (Astra Labs",
       title: "Hardware Security Trainee",
       organisation: "CyStar, IIT Madras",
       description: "I built a microcontroller-based prototype of a printer and cartridge interface. I developed the firmware, integrated the PCB and tested how both devices handled unexpected I²C messages."
     },
     {
-      tab: "Teaching",
+      tab: "IITM",
       title: "Teaching Assistant · Electronic Product Design",
       organisation: "Department of Electrical Engineering, IIT Madras",
       description: "I helped students interpret component datasheets, estimate power dissipation in voltage regulators and translate circuit schematics into PCB layouts using KiCad."
@@ -69,8 +69,8 @@ window.portfolio = {
       organisation: "Power Electronics Lab · IISc Bengaluru",
       field: "Power electronics",
       summary: "A switched-capacitor circuit for transferring charge between four battery cells.",
-      description: "I modelled the switching sequence in LTspice and evaluated capacitor sizing and voltage differences between cells. I designed a separate analog front end to measure each cell voltage.",
-      instruction: "Adjust the slider to see the four voltages converge in an idealised model. The values illustrate the principle and do not represent measured data."
+      description: "I modelled the switching sequence in LTspice and evaluated capacitor sizing and voltage differences between cells. I designed a separate analog front end to measure each cell voltage within the BMS.",
+      instruction: "Adjust the slider to see the voltages converge in an idealised model and Designed a robust PCB for the BMS. The values illustrate the principle and do not represent measured data."
     },
     {
       demo: "noise",
