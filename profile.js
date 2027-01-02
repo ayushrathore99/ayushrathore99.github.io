@@ -25,7 +25,7 @@ window.portfolio = {
       tab: "IISc",
       title: "Research Assistant · Power Electronics",
       organisation: "Power Electronics Lab, IISc Bengaluru",
-      description: "Under Prof. L. Umanand’s guidance, I modelled a four-cell balancing circuit in LTspice. I designed a differential sensing stage and low-pass filter to condition each cell voltage for a 3.3 V microcontroller."
+      description: "Under Prof. L. Umanand’s guidance, I modelled a multi-cell balancing circuit in LTspice. I designed a differential sensing stage and low-pass filter to condition each cell voltage for a 3.3 V microcontroller."
     },
     {
       tab: "CPPICS",
